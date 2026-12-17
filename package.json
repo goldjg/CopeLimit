@@ -7,7 +7,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@netlify/blobs": "^10.7.4",
+    "@netlify/blobs": "^10.7.13",
     "@netlify/functions": "latest",
     "@types/react": "latest",
     "@types/react-dom": "latest",
@@ -16,11 +16,11 @@
     "react": "latest",
     "react-dom": "latest",
     "typescript": "latest",
-    "vite": "^7.3.2",
+    "vite": "^7.3.8",
     "web-push": "^3.6.7"
   },
   "devDependencies": {
-    "sharp": "^0.34.5",
-    "vitest": "^4.1.5"
+    "sharp": "^0.35.5",
+    "vitest": "^4.1.11"
   }
 }
